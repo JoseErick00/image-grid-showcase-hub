@@ -1,5 +1,6 @@
 import AppDownloadIcon from "@/components/AppDownloadIcon";
 import { Button } from "@/components/ui/button";
+import SEO from "@/components/SEO";
 
 // Import platform logos (provided assets)
 import logoAmazon from "@/assets/platform-logos/amazon-white.png";
@@ -35,6 +36,10 @@ const SobreLojas = () => {
 
   return (
     <div className="min-h-screen bg-[#1a1a1a]">
+      <SEO
+        title="Sobre as plataformas - Amazon, Shopee, AliExpress e Alibaba | iNeed Brasil"
+        description="Entenda como funcionam Amazon, Shopee, AliExpress e Alibaba: como comprar, prazos de entrega e dicas para aproveitar os melhores achados."
+      />
       {/* Header Section */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="text-center mb-16">

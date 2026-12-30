@@ -2,6 +2,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Header from "./Header";
 import Footer from "./Footer";
+import DefaultSEO from "./DefaultSEO";
 import GridLayoutToggle from "./GridLayoutToggle";
 import { NotificationPromptDialog } from "./NotificationPromptDialog";
 import { useFirstLoginNotificationPrompt } from "@/hooks/useFirstLoginNotificationPrompt";
@@ -36,6 +37,7 @@ const Layout = () => {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <DefaultSEO />
       <Header />
       <main className="flex-1">
         <Outlet />

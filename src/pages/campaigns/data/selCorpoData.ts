@@ -18,19 +18,19 @@ export const selCorpoData: CampaignConfig = {
     title: "Produtos para Cuidado Corporal - Seleção Completa | iNeed Store",
     description: "Descubra os melhores produtos para cuidados corporais: hidratantes, massageadores, tratamentos, depiladores e muito mais com os melhores preços!",
     keywords: "cuidado corporal, hidratante, massageador, tratamento corporal, depilador, balança digital, corretor postura, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/saude/sel-corpo",
+    canonicalUrl: "https://www.ineedbrasil.com.br/saude/sel-corpo",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção para o Corpo",
       "description": "Uma seleção muito bacana de 'cuidados' com o corpo!",
-      "url": "https://ineedstore.com.br/brasil/saude/sel-corpo",
+      "url": "https://www.ineedbrasil.com.br/saude/sel-corpo",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

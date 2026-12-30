@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Share2, Coins } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { supabase } from '@/integrations/supabase/client';
+import { getProductCounts } from '@/lib/productCounts';
 import { toast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
 import { useGamification } from '@/contexts/GamificationContext';
@@ -27,17 +28,8 @@ const ShareButton = ({ productId, shareData, className = '', variant = 'default'
   }, [productId]);
 
   const fetchShareCount = async () => {
-    const { data, error } = await supabase
-      .from('product_likes')
-      .select('share_count')
-      .eq('product_id', productId)
-      .maybeSingle();
-
-    if (!error && data) {
-      setShareCount(data.share_count);
-    } else if (!data) {
-      setShareCount(0);
-    }
+    const counts = await getProductCounts(productId);
+    setShareCount(counts.share_count);
   };
 
   const incrementShareCount = async () => {

@@ -1,4 +1,5 @@
 import CategoryGrid from "@/components/CategoryGrid";
+import SEO from "@/components/SEO";
 
 const USA = () => {
   const handleShare = async () => {
@@ -60,6 +61,10 @@ const USA = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="U.S.A Products - Finds from the biggest shopping apps | iNeed"
+        description="Handpicked products from the United States across Amazon, AliExpress, Shopee, Temu, Alibaba and eBay."
+      />
       {/* Banner */}
       <div 
         className="w-full h-[400px] flex items-center justify-center relative"
@@ -75,9 +80,9 @@ const USA = () => {
 
       {/* Title and Subtitle */}
       <div className="text-center py-12">
-        <h1 className="font-omne-medium text-2xl md:text-5xl text-foreground mb-6 max-w-[80%] md:max-w-[70%] mx-auto">
+        <h2 className="font-omne-medium text-2xl md:text-5xl text-foreground mb-6 max-w-[80%] md:max-w-[70%] mx-auto">
           U.S.A Products
-        </h1>
+        </h2>
         <p className="font-omne-regular text-base md:text-lg text-muted-foreground max-w-[80%] md:max-w-[70%] mx-auto px-4">
           Amazing selection of products from the United States!
         </p>

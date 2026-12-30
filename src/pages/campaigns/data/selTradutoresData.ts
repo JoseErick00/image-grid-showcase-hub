@@ -18,19 +18,19 @@ export const selTradutoresData: CampaignConfig = {
     title: "Seleção de Tradutores - Dispositivos de Tradução Instantânea | iNeed Store",
     description: "Descubra os melhores tradutores instantâneos e dispositivos de tradução! Óculos inteligentes, fones tradutores, tradutores de voz portáteis com os melhores preços.",
     keywords: "tradutores, tradutor instantâneo, tradutor de voz, tradutor portátil, dispositivo tradutor, tradutor de idiomas, tradutor simultâneo, óculos inteligentes, smart glasses, óculos com tradução, óculos tradutor, fones tradutores, fone de ouvido tradutor, tradutor em tempo real, tradutor offline, tradutor de viagem, tradutor multilíngue, tradutor bidirecional, dispositivos inteligentes, gadgets de tradução, tradutor AI, tradutor com IA, inteligência artificial, language translator, translation device, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/tech/sel-tradutores",
+    canonicalUrl: "https://www.ineedbrasil.com.br/tech/sel-tradutores",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção de Tradutores",
       "description": "Os melhores tradutores instantâneos e dispositivos de tradução! Óculos inteligentes e fones tradutores.",
-      "url": "https://ineedstore.com.br/brasil/tech/sel-tradutores",
+      "url": "https://www.ineedbrasil.com.br/tech/sel-tradutores",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

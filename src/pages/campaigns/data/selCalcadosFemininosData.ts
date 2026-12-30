@@ -15,13 +15,13 @@ export const selCalcadosFemininosData: CampaignConfig = {
     title: "Seleção - Calçados Femininos | iNeed Store",
     description: "Descubra os calçados femininos mais bacanas da Shopee, Amazon, Alibaba e AliExpress. Sandálias, tênis, plataformas e sapatos da moda para todas as ocasiões.",
     keywords: "Calçados, Calçados femininos, Sapatos legais, Fashion, Sandálias, Plataformas, Tênis de corrida, tênis da moda, sapatos da moda, Novidades, Gadgets, Smart home, Smartwatch, relógios inteligentes, robôs, Smart glasses, Óculos com IA, Fones com tradução, Carregadores, Zoom para celular, Smartphone, Celulares, fones de ouvidos, tênis, óculos de sol, produtos legais, achados online, achados da shopee, achados aliexpress, coisas legais, presentes, natal, carnaval, dias das mães, dia dos pais, dia do amigo, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/incriveis/sel-calcados-femininos",
+    canonicalUrl: "https://www.ineedbrasil.com.br/incriveis/sel-calcados-femininos",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção - Calçados Femininos",
       "description": "Descubra os calçados femininos mais bacanas da Shopee, Amazon, Alibaba e AliExpress.",
-      "url": "https://ineedstore.com.br/brasil/incriveis/sel-calcados-femininos",
+      "url": "https://www.ineedbrasil.com.br/incriveis/sel-calcados-femininos",
       "mainEntity": {
         "@type": "ItemList",
         "itemListElement": [

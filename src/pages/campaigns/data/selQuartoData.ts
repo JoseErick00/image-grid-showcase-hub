@@ -17,19 +17,19 @@ export const selQuartoData: CampaignConfig = {
     title: "Produtos para Quarto - Decoração e Organização | iNeed Store",
     description: "Encontre os melhores produtos para seu quarto: luminárias, organizadores, roupa de cama, decoração e muito mais com os melhores preços!",
     keywords: "decoração quarto, luminária, organizador, roupa de cama, abajur, umidificador, massageador, projetor 4K, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/casa/sel-quarto",
+    canonicalUrl: "https://www.ineedbrasil.com.br/casa/sel-quarto",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção para o Quarto",
       "description": "Descubra os melhores achados para deixar seu quarto ainda mais aconchegante!",
-      "url": "https://ineedstore.com.br/brasil/casa/sel-quarto",
+      "url": "https://www.ineedbrasil.com.br/casa/sel-quarto",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

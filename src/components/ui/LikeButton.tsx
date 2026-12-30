@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { supabase } from '@/integrations/supabase/client';
+import { getProductCounts } from '@/lib/productCounts';
 import { cn } from '@/lib/utils';
 import { useGamification } from '@/contexts/GamificationContext';
 import { useToast } from '@/hooks/use-toast';
@@ -72,24 +73,8 @@ const LikeButton = ({ productId, productData, className, compact = false, showHi
   };
 
   const fetchLikeCount = async () => {
-    try {
-      const { data, error } = await supabase
-        .from('product_likes')
-        .select('like_count')
-        .eq('product_id', productId)
-        .maybeSingle();
-
-      if (error) {
-        console.error('Error fetching likes:', error);
-        return;
-      }
-
-      if (data) {
-        setLikeCount(data.like_count);
-      }
-    } catch (error) {
-      console.error('Error fetching likes:', error);
-    }
+    const counts = await getProductCounts(productId);
+    setLikeCount(counts.like_count);
   };
 
   const handleLike = async (e: React.MouseEvent) => {

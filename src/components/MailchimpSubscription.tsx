@@ -29,19 +29,19 @@ const MailchimpSubscription = () => {
       initScript.setAttribute('data-mailchimp-init', 'true');
       initScript.innerHTML = `
         (function(){
-          if (typeof window !== 'undefined' && typeof (window as any).jQuery !== 'undefined') {
+          if (typeof window !== 'undefined' && typeof window.jQuery !== 'undefined') {
             (function($) {
-              (window as any).fnames = new Array(); 
-              (window as any).ftypes = new Array();
-              (window as any).fnames[0]='EMAIL';(window as any).ftypes[0]='email';
-              (window as any).fnames[1]='FNAME';(window as any).ftypes[1]='text';
-              (window as any).fnames[2]='LNAME';(window as any).ftypes[2]='text';
-              (window as any).fnames[3]='ADDRESS';(window as any).ftypes[3]='address';
-              (window as any).fnames[4]='PHONE';(window as any).ftypes[4]='phone';
-              (window as any).fnames[5]='BIRTHDAY';(window as any).ftypes[5]='birthday';
-              (window as any).fnames[6]='COMPANY';(window as any).ftypes[6]='text';
+              window.fnames = new Array(); 
+              window.ftypes = new Array();
+              window.fnames[0]='EMAIL';window.ftypes[0]='email';
+              window.fnames[1]='FNAME';window.ftypes[1]='text';
+              window.fnames[2]='LNAME';window.ftypes[2]='text';
+              window.fnames[3]='ADDRESS';window.ftypes[3]='address';
+              window.fnames[4]='PHONE';window.ftypes[4]='phone';
+              window.fnames[5]='BIRTHDAY';window.ftypes[5]='birthday';
+              window.fnames[6]='COMPANY';window.ftypes[6]='text';
             })(jQuery);
-            (window as any).$mcj = (window as any).jQuery.noConflict(true);
+            window.$mcj = window.jQuery.noConflict(true);
           } else {
             console.warn('Mailchimp jQuery not found; skipping mc-validate init');
           }

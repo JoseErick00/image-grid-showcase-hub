@@ -1,4 +1,13 @@
 import { Helmet } from 'react-helmet-async';
+import { useLocation } from 'react-router-dom';
+import {
+  BRASIL_BASE_URL,
+  USA_BASE_URL,
+  absoluteImageUrl,
+  buildTitle,
+  getCanonicalUrl,
+  isUsaPage,
+} from '@/lib/seo';
 
 interface SEOProps {
   title: string;
@@ -7,53 +16,50 @@ interface SEOProps {
   canonicalUrl?: string;
   ogImage?: string;
   structuredData?: object;
+  noindex?: boolean;
 }
 
-const SEO = ({ 
-  title, 
-  description, 
+const SEO = ({
+  title,
+  description,
   keywords,
   canonicalUrl,
-  ogImage = '/lovable-uploads/default-og-image.jpg',
-  structuredData
+  ogImage,
+  structuredData,
+  noindex = false,
 }: SEOProps) => {
-  const fullTitle = `${title} | iNeed Store`;
-  const currentUrl = canonicalUrl || window.location.href;
+  const { pathname } = useLocation();
+  const usa = isUsaPage(window.location.hostname, pathname);
+  const base = usa ? USA_BASE_URL : BRASIL_BASE_URL;
+
+  const fullTitle = buildTitle(title);
+  const currentUrl = canonicalUrl || getCanonicalUrl(window.location.hostname, pathname);
+  const image = absoluteImageUrl(ogImage, base);
 
   return (
     <Helmet>
-      {/* Primary Meta Tags */}
+      <html lang={usa ? 'en' : 'pt-BR'} />
       <title>{fullTitle}</title>
-      <meta name="title" content={fullTitle} />
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
-      
-      {/* Canonical URL */}
+
       <link rel="canonical" href={currentUrl} />
 
-      {/* Open Graph / Facebook */}
       <meta property="og:type" content="website" />
       <meta property="og:url" content={currentUrl} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
-      <meta property="og:image" content={ogImage} />
-      <meta property="og:site_name" content="iNeed Store" />
-      <meta property="og:locale" content="pt_BR" />
+      <meta property="og:image" content={image} />
+      <meta property="og:site_name" content={usa ? 'iNeed Stores' : 'iNeed Brasil'} />
+      <meta property="og:locale" content={usa ? 'en_US' : 'pt_BR'} />
 
-      {/* Twitter */}
-      <meta property="twitter:card" content="summary_large_image" />
-      <meta property="twitter:url" content={currentUrl} />
-      <meta property="twitter:title" content={fullTitle} />
-      <meta property="twitter:description" content={description} />
-      <meta property="twitter:image" content={ogImage} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={fullTitle} />
+      <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={image} />
 
-      {/* Additional SEO Tags */}
-      <meta name="robots" content="index, follow" />
-      <meta name="language" content="Portuguese" />
-      <meta name="revisit-after" content="7 days" />
-      <meta name="author" content="iNeed Store" />
+      <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
 
-      {/* Structured Data (JSON-LD) */}
       {structuredData && (
         <script type="application/ld+json">
           {JSON.stringify(structuredData)}

@@ -18,19 +18,19 @@ export const selIncriveis01Data: CampaignConfig = {
     title: "Seleção OS INCRÍVEIS 01 - Achados Bacanas da Internet | iNeed Store",
     description: "Os achados mais bacanas da internet! Seleção das novidades e produtos mais bem avaliados nas plataformas com 4.5 a 5 estrelas.",
     keywords: "Novidades, Gadgets, Smart home, Smartwatch, relógios inteligentes, robôs, Smart glasses, Óculos com IA, Fones com tradução, Carregadores, Zoom para celular, Smartphone, Celulares, fones de ouvidos, tênis, óculos de sol, produtos legais, achados online, achados da shopee, achados aliexpress, coisas legais, presentes, natal, carnaval, dias das mães, dia dos pais, dia do amigo, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/incriveis/sel-incriveis-01",
+    canonicalUrl: "https://www.ineedbrasil.com.br/incriveis/sel-incriveis-01",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção OS INCRÍVEIS 01",
       "description": "Os achados mais bacanas da internet! Seleção das novidades e produtos mais bem avaliados nas plataformas.",
-      "url": "https://ineedstore.com.br/brasil/incriveis/sel-incriveis-01",
+      "url": "https://www.ineedbrasil.com.br/incriveis/sel-incriveis-01",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

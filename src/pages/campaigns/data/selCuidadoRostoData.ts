@@ -18,19 +18,19 @@ export const selCuidadoRostoData: CampaignConfig = {
     title: "Produtos para Cuidado Facial - Skincare Completo | iNeed Store",
     description: "Os melhores produtos para cuidados faciais: cremes com colágeno, massageadores antirrugas, máscaras detox, tratamentos para manchas e muito mais!",
     keywords: "cuidado facial, skincare, creme facial, massageador facial, máscara facial, anti-idade, colágeno, vitamina C, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/saude/sel-cuidado-rosto",
+    canonicalUrl: "https://www.ineedbrasil.com.br/saude/sel-cuidado-rosto",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção - Cuidado com o rosto",
       "description": "Os melhores produtos para cuidados faciais e beleza!",
-      "url": "https://ineedstore.com.br/brasil/saude/sel-cuidado-rosto",
+      "url": "https://www.ineedbrasil.com.br/saude/sel-cuidado-rosto",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

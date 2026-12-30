@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { GamificationProvider } from "./contexts/GamificationContext";
 import { isBrasilDomain } from "./hooks/useCurrentDomain";
 
@@ -72,8 +72,6 @@ import BrasilIncriveisSelIncriveis03 from "./pages/campaigns/BrasilIncriveisSelI
 import BrasilIncriveisSelIncriveis04 from "./pages/campaigns/BrasilIncriveisSelIncriveis04";
 import BrasilIncriveisSelCalcadosFemininos from "./pages/campaigns/BrasilIncriveisSelCalcadosFemininos";
 import BrasilIncriveisSelCalcadosMasculinos from "./pages/campaigns/BrasilIncriveisSelCalcadosMasculinos";
-import BrasilTechSelFonesOuvido from "./pages/campaigns/BrasilTechSelFonesOuvido";
-import BrasilTechSelTradutores from "./pages/campaigns/BrasilTechSelTradutores";
 
 const queryClient = new QueryClient();
 
@@ -145,8 +143,8 @@ const App = () => {
                       <Route path="incriveis/sel-incriveis-04" element={<BrasilIncriveisSelIncriveis04 />} />
                       <Route path="incriveis/sel-calcados-femininos" element={<BrasilIncriveisSelCalcadosFemininos />} />
                       <Route path="incriveis/sel-calcados-masculinos" element={<BrasilIncriveisSelCalcadosMasculinos />} />
-                      <Route path="tech/sel-fones-ouvido" element={<BrasilTechSelFonesOuvido />} />
-                      <Route path="tech/sel-tradutores" element={<BrasilTechSelTradutores />} />
+                      <Route path="tech/sel-fones-ouvido" element={<Navigate to="/tech" replace />} />
+                      <Route path="tech/sel-tradutores" element={<Navigate to="/tech" replace />} />
                       
                       {/* Dynamic campaign route */}
                       <Route path="campanha/:slug" element={<DynamicCampaignPage />} />
@@ -193,8 +191,8 @@ const App = () => {
                       <Route path="brasil/incriveis/sel-incriveis-04" element={<BrasilIncriveisSelIncriveis04 />} />
                       <Route path="brasil/incriveis/sel-calcados-femininos" element={<BrasilIncriveisSelCalcadosFemininos />} />
                       <Route path="brasil/incriveis/sel-calcados-masculinos" element={<BrasilIncriveisSelCalcadosMasculinos />} />
-                      <Route path="brasil/tech/sel-fones-ouvido" element={<BrasilTechSelFonesOuvido />} />
-                      <Route path="brasil/tech/sel-tradutores" element={<BrasilTechSelTradutores />} />
+                      <Route path="brasil/tech/sel-fones-ouvido" element={<Navigate to="/brasil/tech" replace />} />
+                      <Route path="brasil/tech/sel-tradutores" element={<Navigate to="/brasil/tech" replace />} />
                       <Route path="brasil/campanha/:slug" element={<DynamicCampaignPage />} />
                       <Route path="brasil/usa" element={<USA />} />
                     </>

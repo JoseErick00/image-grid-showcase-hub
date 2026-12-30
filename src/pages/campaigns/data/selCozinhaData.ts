@@ -17,19 +17,19 @@ export const selCozinhaData: CampaignConfig = {
     title: "Produtos para Cozinha - Utensílios e Eletrodomésticos | iNeed Store",
     description: "Os melhores utensílios e eletrodomésticos para sua cozinha: panelas, batedeiras, cafeteiras, airfryer, moedor de café e muito mais!",
     keywords: "utensílios cozinha, panela, batedeira, cafeteira, moedor café, airfryer, liquidificador, wok, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/casa/sel-cozinha",
+    canonicalUrl: "https://www.ineedbrasil.com.br/casa/sel-cozinha",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção para Cozinha",
       "description": "As novidades mais legais e os baratinhos e estilosos que estão a fim de ir para sua cozinha!",
-      "url": "https://ineedstore.com.br/brasil/casa/sel-cozinha",
+      "url": "https://www.ineedbrasil.com.br/casa/sel-cozinha",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

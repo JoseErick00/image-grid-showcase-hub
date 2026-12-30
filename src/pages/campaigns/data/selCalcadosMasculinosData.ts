@@ -15,13 +15,13 @@ export const selCalcadosMasculinosData: CampaignConfig = {
     title: "Seleção - Calçados Masculinos | iNeed Store",
     description: "Descubra os calçados masculinos mais bacanas da Shopee, Amazon, Alibaba e AliExpress. Tênis de corrida, placa de carbono, chinelos e sapatos para todas as ocasiões.",
     keywords: "Sapatos masculinos, Tênis de corrida, Placa de carbono, Treinos, Academia, Dia dos Pais, Presente para homens, Chinelo masculino, percatas, papete, Sapatos, Novidades, Gadgets, Smart home, Smartwatch, relógios inteligentes, robôs, Smart glasses, Óculos com IA, Fones com tradução, Carregadores, Zoom para celular, Smartphone, Celulares, fones de ouvidos, tênis, óculos de sol, produtos legais, achados online, achados da shopee, achados aliexpress, coisas legais, presentes, natal, carnaval, dias das mães, dia dos pais, dia do amigo, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/incriveis/sel-calcados-masculinos",
+    canonicalUrl: "https://www.ineedbrasil.com.br/incriveis/sel-calcados-masculinos",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção - Calçados Masculinos",
       "description": "Descubra os calçados masculinos mais bacanas da Shopee, Amazon, Alibaba e AliExpress.",
-      "url": "https://ineedstore.com.br/brasil/incriveis/sel-calcados-masculinos",
+      "url": "https://www.ineedbrasil.com.br/incriveis/sel-calcados-masculinos",
       "mainEntity": {
         "@type": "ItemList",
         "itemListElement": [

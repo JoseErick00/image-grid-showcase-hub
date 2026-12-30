@@ -167,18 +167,18 @@ const CuponomiaVsIneedBrasil = () => {
         </nav>
 
         {/* Versus header */}
-        <div className="flex items-center justify-center gap-6 md:gap-10 mb-16">
+        <div className="flex items-center justify-center gap-4 md:gap-10 mb-16">
           <img
             src="/app-icon.png"
             alt="Logo iNeed Brasil"
-            className="h-20 md:h-24 w-auto rounded-2xl"
+            className="h-14 sm:h-20 md:h-24 w-auto shrink-0 rounded-2xl"
             loading="eager"
           />
-          <span className="font-omne-medium text-3xl md:text-4xl text-[#777777]">VS</span>
+          <span className="font-omne-medium text-2xl sm:text-3xl md:text-4xl text-[#777777] shrink-0">VS</span>
           <img
             src={cuponomiaLogo}
             alt="Logo Cuponomia"
-            className="h-20 md:h-24 w-auto"
+            className="h-auto w-auto max-h-20 md:max-h-24 max-w-[50%] object-contain"
             loading="eager"
           />
         </div>

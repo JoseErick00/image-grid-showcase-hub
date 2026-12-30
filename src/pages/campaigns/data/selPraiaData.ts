@@ -18,19 +18,19 @@ export const selPraiaData: CampaignConfig = {
     title: "Produtos para Praia - Seleção Completa para Amantes do Mar | iNeed Store",
     description: "Descubra os melhores produtos para praia: cadeiras, guarda-sóis, coolers, toalhas, acessórios de natação e muito mais. Tudo para aproveitar o sol e mar com conforto!",
     keywords: "produtos praia, cadeira praia, guarda-sol, cooler praia, toalha praia, acessórios natação, bolsa praia, óculos sol, protetor solar, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/incriveis/sel-praia",
+    canonicalUrl: "https://www.ineedbrasil.com.br/incriveis/sel-praia",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção amantes de Praia",
       "description": "Tudo para aproveitar o sol, mar e areia com estilo e conforto!",
-      "url": "https://ineedstore.com.br/brasil/incriveis/sel-praia",
+      "url": "https://www.ineedbrasil.com.br/incriveis/sel-praia",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

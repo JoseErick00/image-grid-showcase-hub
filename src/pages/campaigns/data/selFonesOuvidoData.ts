@@ -18,19 +18,19 @@ export const selFonesOuvidoData: CampaignConfig = {
     title: "Seleção Fones de Ouvido - Melhores Headphones e Earbuds | iNeed Store",
     description: "Descubra os melhores fones de ouvido! Seleção especial de headphones, earbuds, fones bluetooth, fones para jogos e esportes com os melhores preços.",
     keywords: "fones de ouvido, headphones, earbuds, fones bluetooth, fones sem fio, wireless, fones gamer, headset gamer, fones esportivos, fones para corrida, fones com cancelamento de ruído, ANC, noise cancelling, fones over-ear, fones in-ear, fones TWS, true wireless, JBL, Sony, Samsung, Xiaomi, Apple AirPods, fones com microfone, fones para celular, fones baratos, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/tech/sel-fones-ouvido",
+    canonicalUrl: "https://www.ineedbrasil.com.br/tech/sel-fones-ouvido",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção Fones de Ouvido",
       "description": "Os melhores fones de ouvido! Seleção especial de headphones, earbuds e fones bluetooth.",
-      "url": "https://ineedstore.com.br/brasil/tech/sel-fones-ouvido",
+      "url": "https://www.ineedbrasil.com.br/tech/sel-fones-ouvido",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

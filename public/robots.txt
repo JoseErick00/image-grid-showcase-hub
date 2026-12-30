@@ -59,3 +59,4 @@ Disallow: /
 # Sitemap
 # -----------------------------------------------
 Sitemap: https://www.ineedbrasil.com.br/sitemap.xml
+Sitemap: https://www.ineedstores.com/sitemap-usa.xml

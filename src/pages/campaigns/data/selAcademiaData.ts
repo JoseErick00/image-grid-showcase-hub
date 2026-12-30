@@ -18,19 +18,19 @@ export const selAcademiaData: CampaignConfig = {
     title: "Produtos para Academia - Equipamentos de Treino | iNeed Store",
     description: "Os melhores produtos para turbinar seu treino: halteres, acessórios fitness, roupas, smartwatches e equipamentos selecionados!",
     keywords: "academia, fitness, treino, musculação, halteres, acessórios fitness, roupas treino, smartwatch, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/esportes/sel-academia",
+    canonicalUrl: "https://www.ineedbrasil.com.br/esportes/sel-academia",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção para Academia",
       "description": "Os melhores produtos para turbinar seu treino e deixar sua academia em casa ainda mais completa!",
-      "url": "https://ineedstore.com.br/brasil/esportes/sel-academia",
+      "url": "https://www.ineedbrasil.com.br/esportes/sel-academia",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

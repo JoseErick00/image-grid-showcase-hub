@@ -18,19 +18,19 @@ export const selCorredoresData: CampaignConfig = {
     title: "Produtos para Corrida - Seleção para Corredores | iNeed Store",
     description: "Os melhores produtos para turbinar sua corrida: tênis, acessórios, suplementos, smartwatches e equipamentos selecionados com os melhores preços!",
     keywords: "corrida, running, tênis corrida, acessórios corredor, meias compressão, smartwatch esportivo, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/esportes/sel-corredores",
+    canonicalUrl: "https://www.ineedbrasil.com.br/esportes/sel-corredores",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção para Corredores",
       "description": "Os melhores produtos para turbinar sua corrida e melhorar seu desempenho!",
-      "url": "https://ineedstore.com.br/brasil/esportes/sel-corredores",
+      "url": "https://www.ineedbrasil.com.br/esportes/sel-corredores",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

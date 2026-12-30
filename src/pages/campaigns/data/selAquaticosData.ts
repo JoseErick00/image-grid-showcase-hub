@@ -18,19 +18,19 @@ export const selAquaticosData: CampaignConfig = {
     title: "Produtos para Esportes Aquáticos - Natação e Mergulho | iNeed Store",
     description: "Os melhores produtos para natação, mergulho e esportes aquáticos: máscaras, nadadeiras, óculos, pranchas e muito mais!",
     keywords: "natação, mergulho, esportes aquáticos, surf, máscara mergulho, nadadeira, óculos natação, prancha, achados, loja de presentes, gadgets, coisas legais, produtos bacanas, Amazon, Shopee, Alibaba, AliExpress, Temu, eBay, Magazine Luiza, Mercado Livre, Americanas.com, Submarino.com",
-    canonicalUrl: "https://ineedstore.com.br/brasil/esportes/sel-aquaticos",
+    canonicalUrl: "https://www.ineedbrasil.com.br/esportes/sel-aquaticos",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Seleção - Aquáticos",
       "description": "Os melhores produtos para natação, mergulho e esportes aquáticos!",
-      "url": "https://ineedstore.com.br/brasil/esportes/sel-aquaticos",
+      "url": "https://www.ineedbrasil.com.br/esportes/sel-aquaticos",
       "publisher": {
         "@type": "Organization",
         "name": "iNeed Store",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://ineedstore.com.br/logo.png"
+          "url": "https://www.ineedbrasil.com.br/pwa-512x512.png"
         }
       },
       "mainEntity": {

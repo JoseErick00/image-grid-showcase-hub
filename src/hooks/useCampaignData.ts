@@ -112,7 +112,7 @@ export const transformToCampaignConfig = (data: CampaignWithData): CampaignConfi
       title: campaign.seo_title || campaign.title,
       description: campaign.seo_description || campaign.subtitle || "",
       keywords: campaign.seo_keywords?.join(", "),
-      canonicalUrl: `https://ineedstore.com.br/brasil/${campaign.slug}`,
+      canonicalUrl: `https://www.ineedbrasil.com.br/campanha/${campaign.slug}`,
     },
   };
 };

@@ -50,16 +50,29 @@ const entries: SitemapEntry[] = [
   { path: "/incriveis/sel-incriveis-04", changefreq: "weekly", priority: "0.7" },
   { path: "/incriveis/sel-calcados-femininos", changefreq: "weekly", priority: "0.7" },
   { path: "/incriveis/sel-calcados-masculinos", changefreq: "weekly", priority: "0.7" },
-  { path: "/tech/sel-fones-ouvido", changefreq: "weekly", priority: "0.7" },
-  { path: "/tech/sel-tradutores", changefreq: "weekly", priority: "0.7" },
 ];
 
-function generateSitemap(entries: SitemapEntry[]) {
+// ineedstores.com (USA catalog) has its own pages and its own sitemap.
+const USA_BASE_URL = "https://www.ineedstores.com";
+const usaEntries: SitemapEntry[] = [
+  { path: "/", changefreq: "daily", priority: "1.0" },
+  { path: "/tech", changefreq: "weekly", priority: "0.9" },
+  { path: "/sports", changefreq: "weekly", priority: "0.9" },
+  { path: "/incredibles", changefreq: "weekly", priority: "0.9" },
+  { path: "/kids", changefreq: "weekly", priority: "0.9" },
+  { path: "/health", changefreq: "weekly", priority: "0.9" },
+  { path: "/home", changefreq: "weekly", priority: "0.9" },
+  { path: "/best-sellers", changefreq: "weekly", priority: "0.8" },
+  { path: "/about", changefreq: "monthly", priority: "0.6" },
+  { path: "/contact", changefreq: "monthly", priority: "0.6" },
+];
+
+function generateSitemap(entries: SitemapEntry[], baseUrl = BASE_URL) {
   const today = new Date().toISOString().split("T")[0];
   const urls = entries.map((e) =>
     [
       `  <url>`,
-      `    <loc>${BASE_URL}${e.path}</loc>`,
+      `    <loc>${baseUrl}${e.path}</loc>`,
       `    <lastmod>${today}</lastmod>`,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
@@ -78,4 +91,5 @@ function generateSitemap(entries: SitemapEntry[]) {
 }
 
 writeFileSync(resolve("public/sitemap.xml"), generateSitemap(entries));
-console.log(`sitemap.xml written (${entries.length} entries)`);
+writeFileSync(resolve("public/sitemap-usa.xml"), generateSitemap(usaEntries, USA_BASE_URL));
+console.log(`sitemap.xml written (${entries.length} entries), sitemap-usa.xml written (${usaEntries.length} entries)`);

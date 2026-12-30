@@ -35,8 +35,6 @@ import BrasilIncriveisSelIncriveis03 from "@/pages/campaigns/BrasilIncriveisSelI
 import BrasilIncriveisSelIncriveis04 from "@/pages/campaigns/BrasilIncriveisSelIncriveis04";
 import BrasilIncriveisSelCalcadosFemininos from "@/pages/campaigns/BrasilIncriveisSelCalcadosFemininos";
 import BrasilIncriveisSelCalcadosMasculinos from "@/pages/campaigns/BrasilIncriveisSelCalcadosMasculinos";
-import BrasilTechSelFonesOuvido from "@/pages/campaigns/BrasilTechSelFonesOuvido";
-import BrasilTechSelTradutores from "@/pages/campaigns/BrasilTechSelTradutores";
 
 /**
  * Brasil Routes Component
@@ -88,8 +86,8 @@ export const BrasilRoutes = () => {
         <Route path="incriveis/sel-incriveis-04" element={<BrasilIncriveisSelIncriveis04 />} />
         <Route path="incriveis/sel-calcados-femininos" element={<BrasilIncriveisSelCalcadosFemininos />} />
         <Route path="incriveis/sel-calcados-masculinos" element={<BrasilIncriveisSelCalcadosMasculinos />} />
-        <Route path="tech/sel-fones-ouvido" element={<BrasilTechSelFonesOuvido />} />
-        <Route path="tech/sel-tradutores" element={<BrasilTechSelTradutores />} />
+        <Route path="tech/sel-fones-ouvido" element={<Navigate to="/tech" replace />} />
+        <Route path="tech/sel-tradutores" element={<Navigate to="/tech" replace />} />
         
         {/* Redirect old /brasil/* routes to new routes */}
         <Route path="brasil/*" element={<Navigate to="/" replace />} />
@@ -139,8 +137,8 @@ export const getBrasilRoutesWithPrefix = () => (
     <Route path="brasil/incriveis/sel-incriveis-04" element={<BrasilIncriveisSelIncriveis04 />} />
     <Route path="brasil/incriveis/sel-calcados-femininos" element={<BrasilIncriveisSelCalcadosFemininos />} />
     <Route path="brasil/incriveis/sel-calcados-masculinos" element={<BrasilIncriveisSelCalcadosMasculinos />} />
-    <Route path="brasil/tech/sel-fones-ouvido" element={<BrasilTechSelFonesOuvido />} />
-    <Route path="brasil/tech/sel-tradutores" element={<BrasilTechSelTradutores />} />
+    <Route path="brasil/tech/sel-fones-ouvido" element={<Navigate to="/brasil/tech" replace />} />
+    <Route path="brasil/tech/sel-tradutores" element={<Navigate to="/brasil/tech" replace />} />
   </>
 );
 
