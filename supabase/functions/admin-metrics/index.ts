@@ -1,4 +1,5 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { isBotUserAgent } from "../_shared/botFilter.ts";
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -121,20 +122,33 @@ Deno.serve(async (req) => {
       return out;
     };
 
-    // Fetch page view metrics
-    let pageViewsCountQuery: any = supabase
-      .from("page_views")
-      .select("*", { count: "exact", head: true });
-    pageViewsCountQuery = applyRange(pageViewsCountQuery);
-    const { count: totalPageViews } = await pageViewsCountQuery;
-
-    let visitorsQuery: any = supabase
-      .from("page_views")
-      .select("visitor_id");
-    visitorsQuery = applyRange(visitorsQuery);
-    const { data: visitorsData } = await visitorsQuery;
-    const uniqueVisitors = new Set(visitorsData?.map((v: any) => v.visitor_id)).size;
-
+    // Fetch page view metrics. Paged (the API returns at most 1000 rows per call)
+    // and with crawler traffic left out, so the numbers reflect people.
+    let totalPageViews = 0;
+    let botPageViews = 0;
+    const visitorIds = new Set<string>();
+    const PAGE_SIZE = 1000;
+    for (let from = 0; ; from += PAGE_SIZE) {
+      let pageQuery: any = supabase
+        .from("page_views")
+        .select("visitor_id, user_agent")
+        .order("created_at", { ascending: true })
+        .order("id", { ascending: true })
+        .range(from, from + PAGE_SIZE - 1);
+      pageQuery = applyRange(pageQuery);
+      const { data: rows, error: pageViewsError } = await pageQuery;
+      if (pageViewsError) throw pageViewsError;
+      for (const row of rows ?? []) {
+        if (isBotUserAgent(row.user_agent)) {
+          botPageViews++;
+        } else {
+          totalPageViews++;
+          visitorIds.add(row.visitor_id);
+        }
+      }
+      if (!rows || rows.length < PAGE_SIZE) break;
+    }
+    const uniqueVisitors = visitorIds.size;
 
     // Fetch all auth users to get emails
     const { data: authUsersData } = await supabase.auth.admin.listUsers();
@@ -309,8 +323,9 @@ Deno.serve(async (req) => {
         success: true,
         data: {
           summary: {
-            totalPageViews: totalPageViews || 0,
+            totalPageViews,
             uniqueVisitors,
+            botPageViews,
             totalUsers,
             usersByLevel,
             totalCoinsEarned,

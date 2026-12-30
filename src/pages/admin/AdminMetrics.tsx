@@ -44,6 +44,7 @@ function spDayBounds(offsetDays: number) {
 interface MetricsData {
   summary: {
     totalPageViews: number;
+    botPageViews?: number;
     uniqueVisitors: number;
     totalUsers: number;
     usersByLevel: {
@@ -260,6 +261,11 @@ const AdminMetricsContent = () => {
             </CardHeader>
             <CardContent>
               <div className="text-2xl font-bold">{(metrics.summary.totalPageViews || 0).toLocaleString()}</div>
+              {(metrics.summary.botPageViews || 0) > 0 && (
+                <p className="text-xs text-gray-500 mt-1">
+                  + {metrics.summary.botPageViews.toLocaleString()} de robôs (não contadas)
+                </p>
+              )}
             </CardContent>
           </Card>
 
