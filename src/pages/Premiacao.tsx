@@ -42,9 +42,7 @@ import { premiacaoSections } from './campaigns/data/premiacaoData';
 const Premiacao = () => {
   const routes = useBrasilRoute();
   const onBrasilDomain = isBrasilDomain();
-  const canonicalUrl = onBrasilDomain 
-    ? 'https://www.ineedbrasil.com.br/premios' 
-    : 'https://www.ineedstores.com/brasil/premios';
+  const canonicalUrl = 'https://www.ineedbrasil.com.br/premios';
   const handleShare = async () => {
     try {
       const url = window.location.href;

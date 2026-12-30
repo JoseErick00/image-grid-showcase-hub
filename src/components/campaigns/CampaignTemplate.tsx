@@ -115,16 +115,16 @@ const CampaignTemplate = ({ config }: CampaignTemplateProps) => {
         await navigator.share(shareData);
       } else {
         await navigator.clipboard.writeText(url);
-        alert('Link copied to clipboard!');
+        alert('Link copiado para a área de transferência!');
       }
     } catch (error) {
       try {
         const url = window.location.href;
         await navigator.clipboard.writeText(url);
-        alert('Link copied to clipboard!');
+        alert('Link copiado para a área de transferência!');
       } catch (clipboardError) {
         console.log('Share and clipboard failed:', error, clipboardError);
-        alert('Unable to share. Please copy the URL manually.');
+        alert('Não foi possível compartilhar. Copie o endereço manualmente.');
       }
     }
   };

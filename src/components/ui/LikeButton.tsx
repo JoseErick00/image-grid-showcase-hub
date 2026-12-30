@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { supabase } from '@/integrations/supabase/client';
-import { getProductCounts } from '@/lib/productCounts';
+import { getProductCounts, isProductFavorite } from '@/lib/productCounts';
 import { cn } from '@/lib/utils';
 import { useGamification } from '@/contexts/GamificationContext';
 import { useToast } from '@/hooks/use-toast';
@@ -54,21 +54,10 @@ const LikeButton = ({ productId, productData, className, compact = false, showHi
 
   const checkDatabaseFavorite = async () => {
     if (!user?.id) return;
-    
-    try {
-      const { data } = await supabase
-        .from('user_favorites')
-        .select('id')
-        .eq('user_id', user.id)
-        .eq('product_id', productId)
-        .maybeSingle();
 
-      if (data) {
-        setHasLiked(true);
-        localStorage.setItem(storageKey, 'true');
-      }
-    } catch (error) {
-      console.error('Error checking favorite:', error);
+    if (await isProductFavorite(user.id, productId)) {
+      setHasLiked(true);
+      localStorage.setItem(storageKey, 'true');
     }
   };
 
